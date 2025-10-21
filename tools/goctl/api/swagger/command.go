@@ -25,6 +25,9 @@ var (
 
 	// VarBoolYaml specifies whether to generate a YAML file.
 	VarBoolYaml bool
+
+	// VarBoolGroup specifies whether to generate operationId with group name.
+	VarBoolGroup bool
 )
 
 func Command(_ *cobra.Command, _ []string) error {

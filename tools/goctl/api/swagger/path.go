@@ -77,7 +77,7 @@ func spec2Path(ctx Context, group apiSpec.Group, route apiSpec.Route) spec.PathI
 	}
 	groupName := getStringFromKVOrDefault(group.Annotation.Properties, propertyKeyGroup, "")
 	operationId := route.Handler
-	if len(groupName) > 0 {
+	if len(groupName) > 0 && VarBoolGroup {
 		operationId = stringx.From(groupName + "_" + route.Handler).ToCamel()
 	}
 	operationId = stringx.From(operationId).Untitle()
